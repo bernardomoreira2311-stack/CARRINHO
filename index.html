@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BM Supplements</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header>
+        <h1>BM SUPPLEMENTS 💪</h1>
+
+        <nav>
+            <a href="#produtos">Produtos</a>
+            <a href="#carrinho">Carrinho</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="produtos">
+            <h2>Catálogo de Produtos</h2>
+
+            <div class="catalogo">
+
+                <div class="produto">
+                    <img src="whey amarelo.jpg" alt="Whey ISOPRO">
+                    <h3>Whey ISOPRO 900g</h3>
+                    <p>R$ 129,90</p>
+                    <button onclick="adicionarProduto('Whey ISOPRO 900g', 129.90, 'whey amarelo.jpg')">
+                        Adicionar 🛒
+                    </button>
+                </div>
+
+                <div class="produto">
+                    <img src="creatina growth.jpg" alt="Creatina Growth">
+                    <h3>Creatina Growth</h3>
+                    <p>R$ 89,90</p>
+                    <button onclick="adicionarProduto('Creatina Growth', 89.90, 'creatina growth.jpg')">
+                        Adicionar 🛒
+                    </button>
+                </div>
+
+                <div class="produto">
+                    <img src="whey MAX.webp" alt="Whey MAX">
+                    <h3>Whey MAX POWER</h3>
+                    <p>R$ 229,90</p>
+                    <button onclick="adicionarProduto('Whey MAX POWER', 229.90, 'whey MAX.webp')">
+                        Adicionar 🛒
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="carrinho" class="carrinho-area">
+            <h2>Carrinho do Monstro 💪🛒</h2>
+
+            <div id="listaCarrinho"></div>
+
+            <h3>Total: R$ <span id="total">0,00</span></h3>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
